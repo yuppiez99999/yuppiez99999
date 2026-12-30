@@ -47,30 +47,30 @@ Maintainer of **BossHunter** in the **shengjidaguai-china** org (升级打怪开
   * 构建多平台岗位采集器（BOSS直聘 / 猎聘 / 智联招聘 / 51job），支持**断点续采**（词级跳过、页级恢复、检查点记录）
 * Raised unit-test coverage of core modules from **15% → 100%** across the collection, filtering and capability layers
   * 把采集 / 过滤 / 能力层核心模块的单元测试覆盖率从 **15% 提升至 100%**
-* **38 pull requests** submitted (**22 merged**) and **81 code reviews** in the org — collaborating with open source developers through the GitHub workflow
-  * 在组织内提交 **38 个 PR**（**22 个已合入**）、完成 **81 次代码评审**，通过 GitHub 流程与开源开发者协作
+* **42 pull requests** submitted (**27 merged**) and **260 pull requests reviewed** in the org — collaborating with open source developers through the GitHub workflow
+  * 在组织内提交 **42 个 PR**（**27 个已合入**）、审查过 **260 个 PR**，通过 GitHub 流程与开源开发者协作
 
 Repository · 仓库：[shengjidaguai-china/BossHunter](https://github.com/shengjidaguai-china/BossHunter) · Organization · 组织：[升级打怪开源社区](https://github.com/shengjidaguai-china)
 
 ### 🌐 Cross-Platform Activity · 全平台贡献
 
-> Historical cross-platform snapshot measured on 2026-10-30 via GitHub REST API · 历史全平台快照于 2026-10-30 经 GitHub REST API 实测
+> Cross-platform contribution snapshot measured on 2026-12-30 via GitHub REST / Search API · 全平台贡献快照于 2026-12-30 经 GitHub REST / Search API 实测
 
 | Metric | Count |
 |---|---|
-| Commits (all repos) | **2,936** |
-| Pull Requests submitted | **181** |
-| Pull Requests merged | **124** |
-| Code Reviews | **81** |
+| Commits (all repos) | **3,642** |
+| Pull Requests submitted | **186** |
+| Pull Requests merged | **129** |
+| Pull Requests reviewed | **260** |
 | Issues opened | **24** |
 | Public Repositories | **125** |
 
 | 指标 | 数量 |
 |---|---|
-| 提交（全仓） | **2,936** |
-| 提交 PR | **181** |
-| 已合入 PR | **124** |
-| 代码评审 | **81** |
+| 提交（全仓） | **3,642** |
+| 提交 PR | **186** |
+| 已合入 PR | **129** |
+| 审查 PR | **260** |
 | 提出 Issue | **24** |
 | 公开仓库 | **125** |
 
