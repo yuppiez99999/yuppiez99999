@@ -28,8 +28,8 @@ Hi 👋, I'm YuppieZ
   * 打通「因子挖掘 → 回测 → 组合优化 → 执行与对冲」的研究到生产全链路
 * 🤖 Building AI applications with **LLMs**、**MCP**、**LangChain**、**Agent Skills**
   * 用 LLM / MCP / LangChain / Agent Skills 构建 AI 应用
-* 🔥 Open Source Maintainer of **BossHunter** — **1.39k+ GitHub Stars**
-  * **BossHunter** 开源项目维护者 —— **1.39k+ Stars**
+* 🔥 Open Source Maintainer of **BossHunter** — **2k+ GitHub Stars**
+  * **BossHunter** 开源项目维护者 —— **2k+ Stars**
 * 🌱 Currently exploring **Alpha Factor Research** and **LLM-driven Trading Agents**
   * 正在研究 **Alpha 因子** 与 **LLM 驱动的交易 Agent**
 * 📍 Beijing, China · 中国 · 北京
@@ -40,8 +40,8 @@ Hi 👋, I'm YuppieZ
 
 ### 🎯 BossHunter
 
-Maintainer of **BossHunter** in the **shengjidaguai-china** org (升级打怪开源社区, 12 repos / 524 followers), an open source project with **1.39k+ GitHub Stars** and **201 Forks**.
-> **升级打怪开源社区（shengjidaguai-china）** 首批开放共建项目 **BossHunter** 正式维护者 —— **1.39k+ Stars**、**201 Forks**（组织共 12 仓库 / 524 followers）。
+Maintainer of **BossHunter** in the **shengjidaguai-china** org (升级打怪开源社区), an open source project with **2,053 GitHub Stars** and **287 Forks**.
+> **升级打怪开源社区（shengjidaguai-china）** 首批开放共建项目 **BossHunter** 正式维护者 —— **2,053 Stars**、**287 Forks**（数据更新于 2026-12-30）。
 
 * Built multi-platform job collectors — **BOSS直聘 / 猎聘 / 智联招聘 / 51job** — with **resumable crawling** (word-level skip, page-level recovery, checkpoint records)
   * 构建多平台岗位采集器（BOSS直聘 / 猎聘 / 智联招聘 / 51job），支持**断点续采**（词级跳过、页级恢复、检查点记录）
@@ -54,7 +54,7 @@ Repository · 仓库：[shengjidaguai-china/BossHunter](https://github.com/sheng
 
 ### 🌐 Cross-Platform Activity · 全平台贡献
 
-> Data measured on 2026-10-30 via GitHub REST API · 数据于 2026-10-30 经 GitHub REST API 实测
+> Historical cross-platform snapshot measured on 2026-10-30 via GitHub REST API · 历史全平台快照于 2026-10-30 经 GitHub REST API 实测
 
 | Metric | Count |
 |---|---|
@@ -63,7 +63,7 @@ Repository · 仓库：[shengjidaguai-china/BossHunter](https://github.com/sheng
 | Pull Requests merged | **124** |
 | Code Reviews | **81** |
 | Issues opened | **24** |
-| Public Repositories | **116** |
+| Public Repositories | **125** |
 
 | 指标 | 数量 |
 |---|---|
@@ -72,7 +72,22 @@ Repository · 仓库：[shengjidaguai-china/BossHunter](https://github.com/sheng
 | 已合入 PR | **124** |
 | 代码评审 | **81** |
 | 提出 Issue | **24** |
-| 公开仓库 | **116** |
+| 公开仓库 | **125** |
+
+---
+
+## 🆕 Recent Community & Project Updates · 社区与项目更新
+
+> Snapshot measured on 2026-12-30 · 数据快照于 2026-12-30
+
+* **BossHunter** is in active maintenance: **2,053 Stars / 287 Forks**, with ongoing PR reviews, issue responses, assignments and code integration.
+  * **BossHunter** 持续维护中：已获得 **2,053 Stars / 287 Forks**，近期主要活跃于 PR 审查、Issue 回复、任务分配与代码合入。
+* Expanding from quantitative tools to multi-agent applications, including **OpenMAIC**, **OpenMAIC-grade6**, and **Self-Evolving_Trader**.
+  * 正在拓展量化工具之外的多智能体应用，包括 **OpenMAIC**、**OpenMAIC-grade6** 和 **Self-Evolving_Trader**。
+* Continuing to maintain the **ETF Tracker** fund-flow monitoring system and the **Financial_Modeling / TrendCast Pro** market prediction pipeline.
+  * 持续维护 **ETF Tracker** 国家队资金监测系统，以及 **Financial_Modeling / TrendCast Pro** 金融市场预测流水线。
+* Building across **A-share / ETF quant, LLM & MCP agents, desktop tools, local AI deployment and open-source automation**.
+  * 持续探索 **A股与ETF量化、LLM与MCP智能体、桌面工具、本地AI部署及开源自动化**。
 
 ---
 
